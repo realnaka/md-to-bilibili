@@ -1,0 +1,4 @@
+interface:
+  display_name: "MD 转 B 站视频"
+  short_description: "把文字文档变成带配音、配图、字幕的视频并上传 B 站"
+  default_prompt: "Use $md-to-bilibili to convert this Markdown document into a narrated, subtitled video and upload it to Bilibili."
